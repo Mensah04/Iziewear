@@ -800,3 +800,116 @@ footer p {
   .success-screen h3 { font-size: 1.5rem; }
   .success-actions .btn { width: 100%; }
 }
+
+/* ===== Size Chart ===== */
+.size-chart-wrapper {
+  width: 100%; /* Stretches to fill the container */
+  margin: 3rem auto 0;
+  background: #fff;
+  border: 1px solid rgba(201, 160, 61, 0.25);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+}
+
+
+.size-chart-header {
+  background: var(--dark);
+  color: #fff;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  border-bottom: 2px solid var(--gold);
+}
+
+.size-chart-header i {
+  color: var(--gold);
+  font-size: 1.5rem;
+  margin-bottom: 0.8rem;
+  display: block;
+}
+.size-chart-header h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  margin-bottom: 0.4rem;
+  color: var(--gold);
+}
+.size-chart-header p {
+  color: #ccc;
+  font-size: 0.85rem;
+  margin: 0;
+}
+.size-chart-header a {
+  color: var(--gold);
+  text-decoration: underline;
+}
+
+.size-chart-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  font-size: 1rem;
+}
+
+.size-chart-table th {
+  background: #f9f7f4;
+  color: var(--dark);
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  padding: 1.4rem;
+  border-bottom: 1px solid rgba(201, 160, 61, 0.2);
+}
+
+.size-chart-table td {
+  padding: 1.2rem; /* More breathing room vertically */
+  color: #444;
+  border-bottom: 1px solid #eee;
+  transition: background 0.2s;
+}
+
+
+.size-chart-table tbody tr:hover td {
+  background: rgba(201, 160, 61, 0.08);
+  color: var(--dark);
+}
+
+.size-chart-table td:first-child {
+  font-weight: 700;
+  color: var(--gold);
+  font-size: 1.15rem;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 576px) {
+  .size-chart-wrapper {
+    border-radius: 12px;
+    margin-top: 2.5rem;
+  }
+  .size-chart-header {
+    padding: 1.5rem 1rem;
+  }
+  .size-chart-table th, 
+  .size-chart-table td {
+    padding: 0.8rem 0.5rem;
+    font-size: 0.85rem;
+  }
+  .size-chart-table td:first-child {
+    font-size: 0.95rem;
+  }
+}
+
+
+/* ===== Size Chart (Full Width) ===== */
+
+/* Keep header the same, just slightly larger padding for wide screens */
+
+
+/* Make the table stretch beautifully */
+
+
+
+
+
+
